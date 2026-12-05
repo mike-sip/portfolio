@@ -44,20 +44,28 @@ export const inventory = [
 
 export const quests = [
   {
-    name: 'Super Smash Marvel',
-    pitch: 'Un jeu de combat 2.5D façon Super Smash Bros : Hulk contre Spider-Man, en style toon.',
-    details: ['23 coups par personnage', 'Simulation déterministe à 60 Hz', '308 tests automatisés', 'Build WebGL jouable dans le navigateur'],
-    stack: ['Unity', 'C#', 'Shaders URP'],
-    status: 'Jouable',
-    color: 'red',
-  },
-  {
     name: "La Carto'Poulet",
     pitch: 'Une app iPhone qui recense les restos spécialisés dans le poulet en France, notés en pilons de 1 à 5.',
     details: ['Carte des restos autour de soi, sans compte', 'Connexion par code email, sans mot de passe', 'Modération : signalement, masquage auto, blocage', 'Restos importés depuis OpenStreetMap'],
     stack: ['SwiftUI', 'MapKit', 'Supabase', 'PostGIS'],
     status: 'Testée sur iPhone',
     color: 'yellow',
+  },
+  {
+    name: 'bumpwise',
+    pitch: 'Une GitHub Action qui dit si une mise à jour de dépendance casse ton code, avant le merge.',
+    details: ['Commente les PR Dependabot et Renovate', 'Changements d’API repérés au fichier et à la ligne', 'Changelog analysé par Claude, citation exacte à l’appui', '159 tests automatisés'],
+    stack: ['Python', 'GitHub Actions', 'API Claude', 'ast'],
+    status: 'v1.0 publiée',
+    color: 'blue',
+  },
+  {
+    name: 'GitHub Flow Platform',
+    pitch: 'Une plateforme GitHub Flow auto-hébergée sur Kubernetes : chaque Pull Request a sa propre URL de preview.',
+    details: ['Preview par PR, supprimée à la fermeture', 'Prod déployée en GitOps avec Argo CD', 'Images scannées et signées, sauvegardes, alertes push', 'Packagée en template Copier réutilisable'],
+    stack: ['Kubernetes (k3s)', 'Argo CD', 'GitHub Actions', 'Helm'],
+    status: 'En prod sur VPS',
+    color: 'green',
   },
 ] as const;
 
